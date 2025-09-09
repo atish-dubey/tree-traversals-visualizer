@@ -4,7 +4,7 @@ An interactive web application for learning and visualizing tree traversal algor
 
 ## 🚀 Live Demo
 
-[**Try the Tree Traversal Visualizer**](https://tree-traversals-visualizer.vercel.app/)
+[**Try the Tree Traversal Visualizer**](https://tree-traversal-visualizer.vercel.app/)
 
 ## ✨ Features
 
